@@ -1,0 +1,4 @@
+Model,MAE,RMSE,Within 10 kg,Within 2.5%
+Baseline: last total,24.65,35.14,0.339,0.354
+Baseline: last total + avg gain,21.45,31.64,0.353,0.412
+XGBoost,17.1,25.06,0.428,0.49

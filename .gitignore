@@ -1,0 +1,11 @@
+# Raw data (too large for GitHub; see README)
+openipf-*.csv
+*.zip
+
+# Intermediate data saved by notebook 01 (recreated by running it)
+outputs/opl_train.csv
+outputs/opl_test.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
