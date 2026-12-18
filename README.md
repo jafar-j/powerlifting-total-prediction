@@ -22,6 +22,4 @@ I predicted a powerlifter's total at their next meet using only their earlier me
 1. Install the packages
    pip install -r requirements.txt
    
-2. Run the notebooks in order: 1, 2, 3, 4. 
-
-All random steps use a fixed `random_state` or `torch.manual_seed`, so rerunning gives the same splits. XGBoost and PyTorch results can still differ slightly between computers (for example, the number of trees chosen by early stopping), but the test scores match to about 0.01 kg. Notebook 3 limits PyTorch to one thread to avoid a hang that happens on some Mac setups.
+2. Run the notebooks in the order: 1, 2, 3, 4. 
