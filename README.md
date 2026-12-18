@@ -22,4 +22,8 @@ I predicted a powerlifter's total at their next meet using only their earlier me
 1. Install the packages
    pip install -r requirements.txt
    
-2. Run the notebooks in the order: 1, 2, 3, 4. 
+2. Download the OpenIPF 66MB bulk CSV (I used the version on December 5, 2026) from
+   https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html
+   and put openipf-2026-12-05-80016dd6.csv in the main folder of the repo.
+   
+3. Run the notebooks in the order: 1, 2, 3, 4. 
